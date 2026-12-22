@@ -1,0 +1,30 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Raw & heavy intermediate local data files (regenerable from raw ZIP)
+data/raw/*.csv
+data/raw/*.zip
+data/cleaned/*.csv
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+data/processed/*.db
+
+# OS artifacts
+.DS_Store
+Thumbs.db
