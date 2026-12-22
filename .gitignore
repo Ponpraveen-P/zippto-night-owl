@@ -28,3 +28,5 @@ data/processed/*.db
 # OS artifacts
 .DS_Store
 Thumbs.db
+
+data/processed/*.parquet
