@@ -6,11 +6,14 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import plotly.graph_objects as go
 import streamlit as st
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.ask_the_data import QUERY_TEMPLATES, answer_question_safely
 
 from dashboard.components.charts import (
     chart_1_night_vs_day,
@@ -265,12 +268,13 @@ def main() -> None:
             "Refunded GMV as % of Gross GMV",
         )
 
-    # Tabs organizing all 12 charts, drill-downs & methodology
-    tab1, tab2, tab3, tab4 = st.tabs([
+    # Tabs organizing all 12 charts, drill-downs, methodology & bonuses
+    tab1, tab2, tab3, tab4, tab5 = st.tabs([
         "Overview & Unit Economics",
         "Operations & Store Drill-Down",
         "Free-Delivery Experiment",
         "Methodology & SQL Verification",
+        "Bonus: Habits, Forecast & Ask Data",
     ])
 
     with tab1:
@@ -397,6 +401,74 @@ def main() -> None:
             {"Question": "Q12. Experiment night orders/user & lift", "Verified Answer": f"Free {q['Q12'][0]['free_delivery_orders_per_user']:.6f} vs Ctrl {q['Q12'][0]['control_orders_per_user']:.6f} (+{q['Q12'][0]['pct_lift']:.4f}%)"},
         ])
         st.table(q_table)
+
+    with tab5:
+        st.subheader("Bonus C — Ask the Data (Validated Read-Only SQL Interface)")
+        presets = [t.sample_prompts[0] for t in QUERY_TEMPLATES.values()]
+        chosen_preset = st.selectbox("Quick Sample Questions", options=presets)
+        user_q = st.text_input("Or ask a natural-language question about Zippto Night Owl:", value=chosen_preset)
+        if user_q.strip():
+            ans = answer_question_safely(user_q)
+            st.markdown(f"**Matched Analysis:** {ans['title']} — *{ans['description']}*")
+            st.dataframe(ans["result_df"], width="stretch")
+            with st.expander("View Validated Read-Only DuckDB SQL"):
+                st.code(ans["sql"], language="sql")
+
+        st.markdown("---")
+        bonus = bundle.get("bonus", {})
+        if bonus:
+            b1, b2 = st.columns(2)
+            with b1:
+                st.subheader("Bonus A — Cross-Day Habit Analysis")
+                hab = bonus["cross_day_habit"]
+                m_hab = hab["matched_city_pre_stratum"]
+                st.info(
+                    f"Matched on city & pre-launch order volume (n={m_hab['matched_users_covered']:,} night adopters): "
+                    f"Night adopters placed **{m_hab['matched_post_day_night_adopters']:.3f}** daytime orders vs. "
+                    f"**{m_hab['matched_post_day_non_night']:.3f}** for matched non-night peers "
+                    f"(diff = **{m_hab['matched_post_diff']:+.3f}**, p = {m_hab['matched_post_p_value']:.4f}). "
+                    "Late-night ordering does **not** spill over into higher daytime frequency."
+                )
+                tier_df = pd.DataFrame(hab["tier_breakdown"]).rename(columns={
+                    "night_tier": "Night Frequency Tier",
+                    "users": "Users",
+                    "pre_day_orders_mean": "Pre-Launch Day Orders",
+                    "post_day_orders_mean": "Post-Launch Day Orders",
+                    "day_orders_change": "Day Order Change",
+                })
+                st.dataframe(tier_df[["Night Frequency Tier", "Users", "Pre-Launch Day Orders", "Post-Launch Day Orders", "Day Order Change"]].round(3), width="stretch")
+
+            with b2:
+                st.subheader("Bonus B — 4-Week Night Demand Forecast (Weeks 17–20)")
+                fc = bonus["night_demand_forecast"]
+                hist_w = pd.DataFrame(fc["historical_weekly"])
+                fut_w = pd.DataFrame(fc["weekly_forecast_w17_w20"])
+                fig_fc = go.Figure()
+                fig_fc.add_trace(go.Scatter(
+                    x=hist_w["week_number"], y=hist_w["night_orders"],
+                    mode="lines+markers", name="Actual Weekly Orders (W9–W16)", line=dict(width=2.5),
+                ))
+                fig_fc.add_trace(go.Scatter(
+                    x=fut_w["week_number"], y=fut_w["hw_damped_forecast_orders"],
+                    mode="lines+markers", name="Damped Holt-Winters Forecast (W17–W20)",
+                    line=dict(dash="dash", width=2.5, color="#F97316"),
+                ))
+                fig_fc.add_trace(go.Scatter(
+                    x=list(fut_w["week_number"]) + list(fut_w["week_number"][::-1]),
+                    y=list(fut_w["hw_ci95_high"]) + list(fut_w["hw_ci95_low"][::-1]),
+                    fill="toself", fillcolor="rgba(249,115,22,0.18)",
+                    line=dict(color="rgba(255,255,255,0)"), name="95% Prediction Interval",
+                ))
+                fig_fc.update_layout(
+                    template="plotly_dark" if dark_mode else "plotly_white",
+                    height=340, margin=dict(l=40, r=20, t=30, b=40),
+                    xaxis_title="Week Number", yaxis_title="Weekly Night Orders",
+                )
+                st.plotly_chart(fig_fc, width="stretch")
+                st.dataframe(
+                    fut_w[["week_number", "start_date", "end_date", "hw_damped_forecast_orders", "hw_ci80_low", "hw_ci80_high", "hw_ci95_low", "hw_ci95_high"]].round(1),
+                    width="stretch",
+                )
 
 
 if __name__ == "__main__":

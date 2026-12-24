@@ -1,0 +1,988 @@
+{
+  "cross_day_habit": {
+    "n_night_adopters": 8968,
+    "n_non_night_users": 33032,
+    "unadjusted": {
+      "pre_day_orders_night_adopters": 3.4539473684210527,
+      "pre_day_orders_non_night": 3.399128118188423,
+      "pre_diff_p_value": 0.13017930176960812,
+      "post_day_orders_night_adopters": 3.4391168599464765,
+      "post_day_orders_non_night": 3.437303221118915,
+      "post_diff": 0.001813638827561359,
+      "post_diff_p_value": 0.9602110190431956,
+      "did_raw_diff": -0.05300561140506792,
+      "did_raw_p_value": 0.08889780166648435
+    },
+    "matched_city_pre_stratum": {
+      "matched_users_covered": 8968,
+      "matched_post_day_night_adopters": 3.4391168599464765,
+      "matched_post_day_non_night": 3.4704778855435965,
+      "matched_post_diff": -0.03136102559712036,
+      "matched_post_se": 0.02847260138402535,
+      "matched_post_p_value": 0.2707027060489562,
+      "matched_did_diff": -0.03225495540715748
+    },
+    "tier_breakdown": [
+      {
+        "night_tier": "0 Night Orders",
+        "users": 33032,
+        "pre_day_orders_mean": 3.399128118188423,
+        "post_day_orders_mean": 3.437303221118915,
+        "day_orders_change": 0.038175102930491644,
+        "post_day_gmv_mean": 1978.0212672559942
+      },
+      {
+        "night_tier": "1 Night Order",
+        "users": 1281,
+        "pre_day_orders_mean": 3.339578454332553,
+        "post_day_orders_mean": 3.4254488680718187,
+        "day_orders_change": 0.0858704137392662,
+        "post_day_gmv_mean": 1966.822295081967
+      },
+      {
+        "night_tier": "2-3 Night Orders",
+        "users": 4116,
+        "pre_day_orders_mean": 3.47910592808552,
+        "post_day_orders_mean": 3.4477648202138,
+        "day_orders_change": -0.03134110787172012,
+        "post_day_gmv_mean": 1978.9394412050535
+      },
+      {
+        "night_tier": "4+ Night Orders",
+        "users": 3571,
+        "pre_day_orders_mean": 3.465975917110053,
+        "post_day_orders_mean": 3.43405208625035,
+        "day_orders_change": -0.03192383085970316,
+        "post_day_gmv_mean": 1977.272075049006
+      }
+    ]
+  },
+  "night_demand_forecast": {
+    "historical_daily": [
+      {
+        "order_date_ist": "2026-09-28 00:00:00",
+        "week_number": 9,
+        "dow": "Monday",
+        "night_orders": 581
+      },
+      {
+        "order_date_ist": "2026-09-29 00:00:00",
+        "week_number": 9,
+        "dow": "Tuesday",
+        "night_orders": 536
+      },
+      {
+        "order_date_ist": "2026-09-30 00:00:00",
+        "week_number": 9,
+        "dow": "Wednesday",
+        "night_orders": 635
+      },
+      {
+        "order_date_ist": "2026-10-01 00:00:00",
+        "week_number": 9,
+        "dow": "Thursday",
+        "night_orders": 559
+      },
+      {
+        "order_date_ist": "2026-10-02 00:00:00",
+        "week_number": 9,
+        "dow": "Friday",
+        "night_orders": 526
+      },
+      {
+        "order_date_ist": "2026-10-03 00:00:00",
+        "week_number": 9,
+        "dow": "Saturday",
+        "night_orders": 523
+      },
+      {
+        "order_date_ist": "2026-10-04 00:00:00",
+        "week_number": 9,
+        "dow": "Sunday",
+        "night_orders": 586
+      },
+      {
+        "order_date_ist": "2026-10-05 00:00:00",
+        "week_number": 10,
+        "dow": "Monday",
+        "night_orders": 536
+      },
+      {
+        "order_date_ist": "2026-10-06 00:00:00",
+        "week_number": 10,
+        "dow": "Tuesday",
+        "night_orders": 534
+      },
+      {
+        "order_date_ist": "2026-10-07 00:00:00",
+        "week_number": 10,
+        "dow": "Wednesday",
+        "night_orders": 514
+      },
+      {
+        "order_date_ist": "2026-10-08 00:00:00",
+        "week_number": 10,
+        "dow": "Thursday",
+        "night_orders": 520
+      },
+      {
+        "order_date_ist": "2026-10-09 00:00:00",
+        "week_number": 10,
+        "dow": "Friday",
+        "night_orders": 551
+      },
+      {
+        "order_date_ist": "2026-10-10 00:00:00",
+        "week_number": 10,
+        "dow": "Saturday",
+        "night_orders": 587
+      },
+      {
+        "order_date_ist": "2026-10-11 00:00:00",
+        "week_number": 10,
+        "dow": "Sunday",
+        "night_orders": 524
+      },
+      {
+        "order_date_ist": "2026-10-12 00:00:00",
+        "week_number": 11,
+        "dow": "Monday",
+        "night_orders": 518
+      },
+      {
+        "order_date_ist": "2026-10-13 00:00:00",
+        "week_number": 11,
+        "dow": "Tuesday",
+        "night_orders": 564
+      },
+      {
+        "order_date_ist": "2026-10-14 00:00:00",
+        "week_number": 11,
+        "dow": "Wednesday",
+        "night_orders": 532
+      },
+      {
+        "order_date_ist": "2026-10-15 00:00:00",
+        "week_number": 11,
+        "dow": "Thursday",
+        "night_orders": 551
+      },
+      {
+        "order_date_ist": "2026-10-16 00:00:00",
+        "week_number": 11,
+        "dow": "Friday",
+        "night_orders": 546
+      },
+      {
+        "order_date_ist": "2026-10-17 00:00:00",
+        "week_number": 11,
+        "dow": "Saturday",
+        "night_orders": 532
+      },
+      {
+        "order_date_ist": "2026-10-18 00:00:00",
+        "week_number": 11,
+        "dow": "Sunday",
+        "night_orders": 548
+      },
+      {
+        "order_date_ist": "2026-10-19 00:00:00",
+        "week_number": 12,
+        "dow": "Monday",
+        "night_orders": 490
+      },
+      {
+        "order_date_ist": "2026-10-20 00:00:00",
+        "week_number": 12,
+        "dow": "Tuesday",
+        "night_orders": 521
+      },
+      {
+        "order_date_ist": "2026-10-21 00:00:00",
+        "week_number": 12,
+        "dow": "Wednesday",
+        "night_orders": 527
+      },
+      {
+        "order_date_ist": "2026-10-22 00:00:00",
+        "week_number": 12,
+        "dow": "Thursday",
+        "night_orders": 496
+      },
+      {
+        "order_date_ist": "2026-10-23 00:00:00",
+        "week_number": 12,
+        "dow": "Friday",
+        "night_orders": 521
+      },
+      {
+        "order_date_ist": "2026-10-24 00:00:00",
+        "week_number": 12,
+        "dow": "Saturday",
+        "night_orders": 472
+      },
+      {
+        "order_date_ist": "2026-10-25 00:00:00",
+        "week_number": 12,
+        "dow": "Sunday",
+        "night_orders": 533
+      },
+      {
+        "order_date_ist": "2026-10-26 00:00:00",
+        "week_number": 13,
+        "dow": "Monday",
+        "night_orders": 480
+      },
+      {
+        "order_date_ist": "2026-10-27 00:00:00",
+        "week_number": 13,
+        "dow": "Tuesday",
+        "night_orders": 522
+      },
+      {
+        "order_date_ist": "2026-10-28 00:00:00",
+        "week_number": 13,
+        "dow": "Wednesday",
+        "night_orders": 543
+      },
+      {
+        "order_date_ist": "2026-10-29 00:00:00",
+        "week_number": 13,
+        "dow": "Thursday",
+        "night_orders": 471
+      },
+      {
+        "order_date_ist": "2026-10-30 00:00:00",
+        "week_number": 13,
+        "dow": "Friday",
+        "night_orders": 521
+      },
+      {
+        "order_date_ist": "2026-10-31 00:00:00",
+        "week_number": 13,
+        "dow": "Saturday",
+        "night_orders": 494
+      },
+      {
+        "order_date_ist": "2026-11-01 00:00:00",
+        "week_number": 13,
+        "dow": "Sunday",
+        "night_orders": 507
+      },
+      {
+        "order_date_ist": "2026-11-02 00:00:00",
+        "week_number": 14,
+        "dow": "Monday",
+        "night_orders": 521
+      },
+      {
+        "order_date_ist": "2026-11-03 00:00:00",
+        "week_number": 14,
+        "dow": "Tuesday",
+        "night_orders": 525
+      },
+      {
+        "order_date_ist": "2026-11-04 00:00:00",
+        "week_number": 14,
+        "dow": "Wednesday",
+        "night_orders": 502
+      },
+      {
+        "order_date_ist": "2026-11-05 00:00:00",
+        "week_number": 14,
+        "dow": "Thursday",
+        "night_orders": 522
+      },
+      {
+        "order_date_ist": "2026-11-06 00:00:00",
+        "week_number": 14,
+        "dow": "Friday",
+        "night_orders": 524
+      },
+      {
+        "order_date_ist": "2026-11-07 00:00:00",
+        "week_number": 14,
+        "dow": "Saturday",
+        "night_orders": 529
+      },
+      {
+        "order_date_ist": "2026-11-08 00:00:00",
+        "week_number": 14,
+        "dow": "Sunday",
+        "night_orders": 514
+      },
+      {
+        "order_date_ist": "2026-11-09 00:00:00",
+        "week_number": 15,
+        "dow": "Monday",
+        "night_orders": 509
+      },
+      {
+        "order_date_ist": "2026-11-10 00:00:00",
+        "week_number": 15,
+        "dow": "Tuesday",
+        "night_orders": 522
+      },
+      {
+        "order_date_ist": "2026-11-11 00:00:00",
+        "week_number": 15,
+        "dow": "Wednesday",
+        "night_orders": 504
+      },
+      {
+        "order_date_ist": "2026-11-12 00:00:00",
+        "week_number": 15,
+        "dow": "Thursday",
+        "night_orders": 510
+      },
+      {
+        "order_date_ist": "2026-11-13 00:00:00",
+        "week_number": 15,
+        "dow": "Friday",
+        "night_orders": 505
+      },
+      {
+        "order_date_ist": "2026-11-14 00:00:00",
+        "week_number": 15,
+        "dow": "Saturday",
+        "night_orders": 524
+      },
+      {
+        "order_date_ist": "2026-11-15 00:00:00",
+        "week_number": 15,
+        "dow": "Sunday",
+        "night_orders": 493
+      },
+      {
+        "order_date_ist": "2026-11-16 00:00:00",
+        "week_number": 16,
+        "dow": "Monday",
+        "night_orders": 499
+      },
+      {
+        "order_date_ist": "2026-11-17 00:00:00",
+        "week_number": 16,
+        "dow": "Tuesday",
+        "night_orders": 516
+      },
+      {
+        "order_date_ist": "2026-11-18 00:00:00",
+        "week_number": 16,
+        "dow": "Wednesday",
+        "night_orders": 551
+      },
+      {
+        "order_date_ist": "2026-11-19 00:00:00",
+        "week_number": 16,
+        "dow": "Thursday",
+        "night_orders": 447
+      },
+      {
+        "order_date_ist": "2026-11-20 00:00:00",
+        "week_number": 16,
+        "dow": "Friday",
+        "night_orders": 516
+      },
+      {
+        "order_date_ist": "2026-11-21 00:00:00",
+        "week_number": 16,
+        "dow": "Saturday",
+        "night_orders": 505
+      },
+      {
+        "order_date_ist": "2026-11-22 00:00:00",
+        "week_number": 16,
+        "dow": "Sunday",
+        "night_orders": 504
+      }
+    ],
+    "historical_weekly": [
+      {
+        "week_number": 9,
+        "night_orders": 3946,
+        "night_net_gmv": 1805904.6199999999
+      },
+      {
+        "week_number": 10,
+        "night_orders": 3766,
+        "night_net_gmv": 1753149.19
+      },
+      {
+        "week_number": 11,
+        "night_orders": 3791,
+        "night_net_gmv": 1751021.8599999999
+      },
+      {
+        "week_number": 12,
+        "night_orders": 3560,
+        "night_net_gmv": 1638139.3199999998
+      },
+      {
+        "week_number": 13,
+        "night_orders": 3538,
+        "night_net_gmv": 1635408.0200000003
+      },
+      {
+        "week_number": 14,
+        "night_orders": 3637,
+        "night_net_gmv": 1689752.96
+      },
+      {
+        "week_number": 15,
+        "night_orders": 3567,
+        "night_net_gmv": 1639790.7599999998
+      },
+      {
+        "week_number": 16,
+        "night_orders": 3538,
+        "night_net_gmv": 1647989.25
+      }
+    ],
+    "diagnostics": {
+      "daily_linear_slope": -1.0385167464114833,
+      "daily_trend_p_value": 9.426991237032819e-06,
+      "dow_anova_f": 0.7330163769625367,
+      "dow_anova_p_value": 0.6253672524269027,
+      "dow_means": [
+        {
+          "dow": "Monday",
+          "mean_orders": 516.75
+        },
+        {
+          "dow": "Tuesday",
+          "mean_orders": 530.0
+        },
+        {
+          "dow": "Wednesday",
+          "mean_orders": 538.5
+        },
+        {
+          "dow": "Thursday",
+          "mean_orders": 509.5
+        },
+        {
+          "dow": "Friday",
+          "mean_orders": 526.25
+        },
+        {
+          "dow": "Saturday",
+          "mean_orders": 520.75
+        },
+        {
+          "dow": "Sunday",
+          "mean_orders": 526.125
+        }
+      ]
+    },
+    "cv_model_comparison": [
+      {
+        "model": "Seasonal Naive (Last Week)",
+        "holdout_14d_mae": 19.357142857142858,
+        "holdout_14d_rmse": 27.33260742357795,
+        "holdout_14d_mape_pct": 3.9121208305246236
+      },
+      {
+        "model": "14-Day Moving Average",
+        "holdout_14d_mae": 14.5,
+        "holdout_14d_rmse": 22.131909736202807,
+        "holdout_14d_mape_pct": 2.9424018948040773
+      },
+      {
+        "model": "Damped Holt-Winters (Add Trend + 7d Season)",
+        "holdout_14d_mae": 15.4923567893328,
+        "holdout_14d_rmse": 20.26980791128116,
+        "holdout_14d_mape_pct": 3.116245048602681
+      },
+      {
+        "model": "Linear Trend + Day-of-Week OLS",
+        "holdout_14d_mae": 23.5962099125452,
+        "holdout_14d_rmse": 26.698347746821238,
+        "holdout_14d_mape_pct": 4.613603313966792
+      }
+    ],
+    "weekly_forecast_w17_w20": [
+      {
+        "week_number": 17,
+        "start_date": "2026-11-23",
+        "end_date": "2026-11-29",
+        "hw_damped_forecast_orders": 3543.5464654770813,
+        "hw_ci80_low": 3462.10950969365,
+        "hw_ci80_high": 3633.605605780038,
+        "hw_ci95_low": 3413.9209916108175,
+        "hw_ci95_high": 3679.068441130958,
+        "ols_forecast_orders": 3435.6428571428437,
+        "ci80_low": 3339.8892657658635,
+        "ci80_high": 3531.396448519824,
+        "ci95_low": 3287.482368681277,
+        "ci95_high": 3583.8033456044104
+      },
+      {
+        "week_number": 18,
+        "start_date": "2026-11-30",
+        "end_date": "2026-12-06",
+        "hw_damped_forecast_orders": 3539.8610747393072,
+        "hw_ci80_low": 3448.38863902473,
+        "hw_ci80_high": 3620.0175200936196,
+        "hw_ci95_low": 3410.7334645517035,
+        "hw_ci95_high": 3670.274878767786,
+        "ols_forecast_orders": 3384.0357142856988,
+        "ci80_low": 3286.927690838816,
+        "ci80_high": 3481.1437377325815,
+        "ci95_low": 3233.779499552365,
+        "ci95_high": 3534.2919290190325
+      },
+      {
+        "week_number": 19,
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-13",
+        "hw_damped_forecast_orders": 3537.546552297994,
+        "hw_ci80_low": 3448.506807701562,
+        "hw_ci80_high": 3623.1314893990416,
+        "hw_ci95_low": 3404.0183199157605,
+        "hw_ci95_high": 3666.2817298909285,
+        "ols_forecast_orders": 3332.4285714285534,
+        "ci80_low": 3233.719758421988,
+        "ci80_high": 3431.1373844351187,
+        "ci95_low": 3179.6954390185447,
+        "ci95_high": 3485.161703838562
+      },
+      {
+        "week_number": 20,
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-20",
+        "hw_damped_forecast_orders": 3536.0929712498755,
+        "hw_ci80_low": 3448.5441486178315,
+        "hw_ci80_high": 3626.22825056071,
+        "hw_ci95_low": 3400.619271578038,
+        "hw_ci95_high": 3668.073395218313,
+        "ols_forecast_orders": 3280.82142857141,
+        "ci80_low": 3180.2772347867663,
+        "ci80_high": 3381.3656223560533,
+        "ci95_low": 3125.248393149069,
+        "ci95_high": 3436.3944639937504
+      }
+    ],
+    "daily_forecast_w17_w20": [
+      {
+        "order_date_ist": "2026-11-23",
+        "week_number": 17,
+        "dow": "Monday",
+        "pred_hw_damped": 495.31260574969673,
+        "hw_ci80_low": 464.1780123222894,
+        "hw_ci80_high": 528.3392289747931,
+        "hw_ci95_low": 450.53990242785073,
+        "hw_ci95_high": 545.1396202141344,
+        "pred_ols": 483.57397959183487,
+        "ci80_low": 447.38252388829375,
+        "ci80_high": 519.765435295376,
+        "ci95_low": 427.5745786496691,
+        "ci95_high": 539.5733805340006
+      },
+      {
+        "order_date_ist": "2026-11-24",
+        "week_number": 17,
+        "dow": "Tuesday",
+        "pred_hw_damped": 509.987143112801,
+        "hw_ci80_low": 479.86147171757,
+        "hw_ci80_high": 544.0708053642871,
+        "hw_ci95_low": 462.67144582391603,
+        "hw_ci95_high": 562.4541759546285,
+        "pred_ols": 496.8239795918352,
+        "ci80_low": 460.6325238882941,
+        "ci80_high": 533.0154352953764,
+        "ci95_low": 440.82457864966943,
+        "ci95_high": 552.823380534001
+      },
+      {
+        "order_date_ist": "2026-11-25",
+        "week_number": 17,
+        "dow": "Wednesday",
+        "pred_hw_damped": 519.6648626602378,
+        "hw_ci80_low": 486.2906984212759,
+        "hw_ci80_high": 552.0479570880209,
+        "hw_ci95_low": 469.8612176433616,
+        "hw_ci95_high": 568.5241810078869,
+        "pred_ols": 505.3239795918345,
+        "ci80_low": 469.13252388829335,
+        "ci80_high": 541.5154352953756,
+        "ci95_low": 449.3245786496687,
+        "ci95_high": 561.3233805340003
+      },
+      {
+        "order_date_ist": "2026-11-26",
+        "week_number": 17,
+        "dow": "Thursday",
+        "pred_hw_damped": 491.9133422227414,
+        "hw_ci80_low": 461.15531075250095,
+        "hw_ci80_high": 524.3881209441571,
+        "hw_ci95_low": 446.5371839402849,
+        "hw_ci95_high": 543.1071878412881,
+        "pred_ols": 476.3239795918348,
+        "ci80_low": 440.1325238882937,
+        "ci80_high": 512.5154352953759,
+        "ci95_low": 420.32457864966904,
+        "ci95_high": 532.3233805340006
+      },
+      {
+        "order_date_ist": "2026-11-27",
+        "week_number": 17,
+        "dow": "Friday",
+        "pred_hw_damped": 509.7413811805588,
+        "hw_ci80_low": 478.43456800141286,
+        "hw_ci80_high": 541.2835426210866,
+        "hw_ci95_low": 460.22979388969685,
+        "hw_ci95_high": 558.8764398614356,
+        "pred_ols": 493.0739795918347,
+        "ci80_low": 456.8825238882936,
+        "ci80_high": 529.2654352953758,
+        "ci95_low": 437.0745786496689,
+        "ci95_high": 549.0733805340005
+      },
+      {
+        "order_date_ist": "2026-11-28",
+        "week_number": 17,
+        "dow": "Saturday",
+        "pred_hw_damped": 505.2546185137448,
+        "hw_ci80_low": 472.66329252234175,
+        "hw_ci80_high": 536.8620434462657,
+        "hw_ci95_low": 456.27569913872696,
+        "hw_ci95_high": 556.9285814376497,
+        "pred_ols": 487.5739795918346,
+        "ci80_low": 451.38252388829346,
+        "ci80_high": 523.7654352953757,
+        "ci95_low": 431.5745786496688,
+        "ci95_high": 543.5733805340004
+      },
+      {
+        "order_date_ist": "2026-11-29",
+        "week_number": 17,
+        "dow": "Sunday",
+        "pred_hw_damped": 511.6725120373005,
+        "hw_ci80_low": 479.289171796902,
+        "hw_ci80_high": 545.3824103491332,
+        "hw_ci95_low": 462.0745336954345,
+        "hw_ci95_high": 560.7728150731905,
+        "pred_ols": 492.94897959183464,
+        "ci80_low": 456.7575238882935,
+        "ci80_high": 529.1404352953758,
+        "ci95_low": 436.94957864966887,
+        "ci95_high": 548.9483805340004
+      },
+      {
+        "order_date_ist": "2026-11-30",
+        "week_number": 18,
+        "dow": "Monday",
+        "pred_hw_damped": 494.675608251412,
+        "hw_ci80_low": 462.28941680548144,
+        "hw_ci80_high": 525.9381245111061,
+        "hw_ci95_low": 444.3495697865081,
+        "hw_ci95_high": 546.2936961417432,
+        "pred_ols": 476.2015306122428,
+        "ci80_low": 439.4981477051741,
+        "ci80_high": 512.9049135193114,
+        "ci95_low": 419.41001959419697,
+        "ci95_high": 532.9930416302885
+      },
+      {
+        "order_date_ist": "2026-12-01",
+        "week_number": 18,
+        "dow": "Tuesday",
+        "pred_hw_damped": 509.39110034819606,
+        "hw_ci80_low": 477.2435635828828,
+        "hw_ci80_high": 541.9976405808112,
+        "hw_ci95_low": 460.6448136785024,
+        "hw_ci95_high": 558.5522072875196,
+        "pred_ols": 489.4515306122432,
+        "ci80_low": 452.7481477051745,
+        "ci80_high": 526.1549135193119,
+        "ci95_low": 432.66001959419737,
+        "ci95_high": 546.243041630289
+      },
+      {
+        "order_date_ist": "2026-12-02",
+        "week_number": 18,
+        "dow": "Wednesday",
+        "pred_hw_damped": 519.1071415103204,
+        "hw_ci80_low": 485.51281719669254,
+        "hw_ci80_high": 551.3173235624402,
+        "hw_ci95_low": 466.50754229585914,
+        "hw_ci95_high": 568.837849066346,
+        "pred_ols": 497.9515306122424,
+        "ci80_low": 461.24814770517366,
+        "ci80_high": 534.6549135193111,
+        "ci95_low": 441.16001959419657,
+        "ci95_high": 554.7430416302882
+      },
+      {
+        "order_date_ist": "2026-12-03",
+        "week_number": 18,
+        "dow": "Thursday",
+        "pred_hw_damped": 491.39147886068656,
+        "hw_ci80_low": 457.50730954535686,
+        "hw_ci80_high": 522.8430593222096,
+        "hw_ci95_low": 441.1842426576774,
+        "hw_ci95_high": 539.9502664916337,
+        "pred_ols": 468.9515306122427,
+        "ci80_low": 432.248147705174,
+        "ci80_high": 505.65491351931144,
+        "ci95_low": 412.1600195941969,
+        "ci95_high": 525.7430416302885
+      },
+      {
+        "order_date_ist": "2026-12-04",
+        "week_number": 18,
+        "dow": "Friday",
+        "pred_hw_damped": 509.25307018734014,
+        "hw_ci80_low": 477.3026768389299,
+        "hw_ci80_high": 542.9498257381379,
+        "hw_ci95_low": 459.85198344365097,
+        "hw_ci95_high": 561.2282210761471,
+        "pred_ols": 485.70153061224266,
+        "ci80_low": 448.998147705174,
+        "ci80_high": 522.4049135193113,
+        "ci95_low": 428.91001959419685,
+        "ci95_high": 542.4930416302884
+      },
+      {
+        "order_date_ist": "2026-12-05",
+        "week_number": 18,
+        "dow": "Saturday",
+        "pred_hw_damped": 504.7977026935591,
+        "hw_ci80_low": 471.2801289915068,
+        "hw_ci80_high": 537.4736537755074,
+        "hw_ci95_low": 458.1277079795217,
+        "hw_ci95_high": 550.3197911829092,
+        "pred_ols": 480.2015306122425,
+        "ci80_low": 443.4981477051738,
+        "ci80_high": 516.9049135193112,
+        "ci95_low": 423.4100195941967,
+        "ci95_high": 536.9930416302883
+      },
+      {
+        "order_date_ist": "2026-12-06",
+        "week_number": 18,
+        "dow": "Sunday",
+        "pred_hw_damped": 511.2449728877928,
+        "hw_ci80_low": 477.71814085289554,
+        "hw_ci80_high": 544.1557250505753,
+        "hw_ci95_low": 463.2278982624656,
+        "hw_ci95_high": 559.3629062007102,
+        "pred_ols": 485.57653061224255,
+        "ci80_low": 448.87314770517384,
+        "ci80_high": 522.2799135193112,
+        "ci95_low": 428.78501959419674,
+        "ci95_high": 542.3680416302884
+      },
+      {
+        "order_date_ist": "2026-12-07",
+        "week_number": 19,
+        "dow": "Monday",
+        "pred_hw_damped": 494.2755570466025,
+        "hw_ci80_low": 459.7013953543783,
+        "hw_ci80_high": 525.3632803484466,
+        "hw_ci95_low": 444.86784707072735,
+        "hw_ci95_high": 544.5219175700903,
+        "pred_ols": 468.8290816326507,
+        "ci80_low": 431.52065714325784,
+        "ci80_high": 506.13750612204353,
+        "ci95_low": 411.10138373025313,
+        "ci95_high": 526.5567795350482
+      },
+      {
+        "order_date_ist": "2026-12-08",
+        "week_number": 19,
+        "dow": "Tuesday",
+        "pred_hw_damped": 509.0167697947163,
+        "hw_ci80_low": 476.11182678054325,
+        "hw_ci80_high": 542.3896433678984,
+        "hw_ci95_low": 456.4587393040207,
+        "hw_ci95_high": 556.5891458988793,
+        "pred_ols": 482.0790816326511,
+        "ci80_low": 444.7706571432583,
+        "ci80_high": 519.3875061220439,
+        "ci95_low": 424.35138373025353,
+        "ci95_high": 539.8067795350486
+      },
+      {
+        "order_date_ist": "2026-12-09",
+        "week_number": 19,
+        "dow": "Wednesday",
+        "pred_hw_damped": 518.7568779400976,
+        "hw_ci80_low": 486.07110643418787,
+        "hw_ci80_high": 550.570188634871,
+        "hw_ci95_low": 468.6781474600192,
+        "hw_ci95_high": 567.1806109356874,
+        "pred_ols": 490.5790816326503,
+        "ci80_low": 453.27065714325744,
+        "ci80_high": 527.8875061220431,
+        "ci95_low": 432.85138373025273,
+        "ci95_high": 548.3067795350478
+      },
+      {
+        "order_date_ist": "2026-12-10",
+        "week_number": 19,
+        "dow": "Thursday",
+        "pred_hw_damped": 491.0637349255877,
+        "hw_ci80_low": 459.00558561502135,
+        "hw_ci80_high": 523.1525286822983,
+        "hw_ci95_low": 442.29091149238474,
+        "hw_ci95_high": 541.5088874814231,
+        "pred_ols": 461.5790816326506,
+        "ci80_low": 424.2706571432578,
+        "ci80_high": 498.8875061220435,
+        "ci95_low": 403.8513837302531,
+        "ci95_high": 519.3067795350482
+      },
+      {
+        "order_date_ist": "2026-12-11",
+        "week_number": 19,
+        "dow": "Friday",
+        "pred_hw_damped": 508.94639802350144,
+        "hw_ci80_low": 476.0226011778608,
+        "hw_ci80_high": 542.6353865871363,
+        "hw_ci95_low": 459.1005477236441,
+        "hw_ci95_high": 559.3811707507392,
+        "pred_ols": 478.3290816326505,
+        "ci80_low": 441.0206571432577,
+        "ci80_high": 515.6375061220433,
+        "ci95_low": 420.60138373025296,
+        "ci95_high": 536.056779535048
+      },
+      {
+        "order_date_ist": "2026-12-12",
+        "week_number": 19,
+        "dow": "Saturday",
+        "pred_hw_damped": 504.51074752520447,
+        "hw_ci80_low": 471.6011036553427,
+        "hw_ci80_high": 537.1780816611227,
+        "hw_ci95_low": 456.0947646764264,
+        "hw_ci95_high": 553.2189247743227,
+        "pred_ols": 472.8290816326504,
+        "ci80_low": 435.52065714325755,
+        "ci80_high": 510.13750612204325,
+        "ci95_low": 415.10138373025285,
+        "ci95_high": 530.556779535048
+      },
+      {
+        "order_date_ist": "2026-12-13",
+        "week_number": 19,
+        "dow": "Sunday",
+        "pred_hw_damped": 510.97646704228424,
+        "hw_ci80_low": 478.930200492868,
+        "hw_ci80_high": 544.4329999968477,
+        "hw_ci95_low": 459.9621912341239,
+        "hw_ci95_high": 561.4110213961176,
+        "pred_ols": 478.20408163265046,
+        "ci80_low": 440.8956571432576,
+        "ci80_high": 515.5125061220433,
+        "ci95_low": 420.4763837302529,
+        "ci95_high": 535.931779535048
+      },
+      {
+        "order_date_ist": "2026-12-14",
+        "week_number": 20,
+        "dow": "Monday",
+        "pred_hw_damped": 494.02431435428355,
+        "hw_ci80_low": 459.46017415547385,
+        "hw_ci80_high": 525.6219200598622,
+        "hw_ci95_low": 443.5024732182937,
+        "hw_ci95_high": 543.0378506147209,
+        "pred_ols": 461.4566326530586,
+        "ci80_low": 423.4544994351081,
+        "ci80_high": 499.45876587100906,
+        "ci95_low": 402.6555523052078,
+        "ci95_high": 520.2577130009095
+      },
+      {
+        "order_date_ist": "2026-12-15",
+        "week_number": 20,
+        "dow": "Tuesday",
+        "pred_hw_damped": 508.78168034880827,
+        "hw_ci80_low": 476.37942758404586,
+        "hw_ci80_high": 542.6795853828908,
+        "hw_ci95_low": 458.8210495493006,
+        "hw_ci95_high": 558.3708202327539,
+        "pred_ols": 474.706632653059,
+        "ci80_low": 436.7044994351085,
+        "ci80_high": 512.7087658710095,
+        "ci95_low": 415.9055523052082,
+        "ci95_high": 533.5077130009098
+      },
+      {
+        "order_date_ist": "2026-12-16",
+        "week_number": 20,
+        "dow": "Wednesday",
+        "pred_hw_damped": 518.5369031935,
+        "hw_ci80_low": 484.61728178065596,
+        "hw_ci80_high": 552.2618606728109,
+        "hw_ci95_low": 467.6660636753218,
+        "hw_ci95_high": 570.0490180246697,
+        "pred_ols": 483.2066326530582,
+        "ci80_low": 445.2044994351077,
+        "ci80_high": 521.2087658710087,
+        "ci95_low": 424.4055523052074,
+        "ci95_high": 542.007713000909
+      },
+      {
+        "order_date_ist": "2026-12-17",
+        "week_number": 20,
+        "dow": "Thursday",
+        "pred_hw_damped": 490.85790310292225,
+        "hw_ci80_low": 458.78400161085244,
+        "hw_ci80_high": 523.233153049276,
+        "hw_ci95_low": 442.6444956840013,
+        "hw_ci95_high": 539.0499666454073,
+        "pred_ols": 454.20663265305853,
+        "ci80_low": 416.20449943510806,
+        "ci80_high": 492.208765871009,
+        "ci95_low": 395.4055523052077,
+        "ci95_high": 513.0077130009093
+      },
+      {
+        "order_date_ist": "2026-12-18",
+        "week_number": 20,
+        "dow": "Friday",
+        "pred_hw_damped": 508.7537998281309,
+        "hw_ci80_low": 473.99455252036796,
+        "hw_ci80_high": 540.7085458678466,
+        "hw_ci95_low": 457.1382262180907,
+        "hw_ci95_high": 557.7863520696129,
+        "pred_ols": 470.9566326530585,
+        "ci80_low": 432.954499435108,
+        "ci80_high": 508.95876587100895,
+        "ci95_low": 412.15555230520766,
+        "ci95_high": 529.7577130009092
+      },
+      {
+        "order_date_ist": "2026-12-19",
+        "week_number": 20,
+        "dow": "Saturday",
+        "pred_hw_damped": 504.3305321222622,
+        "hw_ci80_low": 472.8959495363786,
+        "hw_ci80_high": 537.261916250158,
+        "hw_ci95_low": 457.11554976645397,
+        "hw_ci95_high": 554.9115299890286,
+        "pred_ols": 465.45663265305836,
+        "ci80_low": 427.4544994351079,
+        "ci80_high": 503.45876587100884,
+        "ci95_low": 406.65555230520755,
+        "ci95_high": 524.2577130009092
+      },
+      {
+        "order_date_ist": "2026-12-20",
+        "week_number": 20,
+        "dow": "Sunday",
+        "pred_hw_damped": 510.8078382999684,
+        "hw_ci80_low": 480.0017239216881,
+        "hw_ci80_high": 545.2343359290712,
+        "hw_ci95_low": 462.5664395803226,
+        "hw_ci95_high": 561.5984283504978,
+        "pred_ols": 470.83163265305836,
+        "ci80_low": 432.8294994351079,
+        "ci80_high": 508.83376587100884,
+        "ci95_low": 412.03055230520755,
+        "ci95_high": 529.6327130009092
+      }
+    ]
+  }
+}

@@ -168,7 +168,7 @@ def test_streamlit_app_renders_without_errors() -> None:
     at = AppTest.from_file(PROJECT_ROOT / "dashboard" / "app.py", default_timeout=30)
     at.run()
     assert not at.exception
-    assert len(at.tabs) == 4
+    assert len(at.tabs) == 5
     at.sidebar.toggle[0].set_value(True).run()
     assert not at.exception
     at.sidebar.radio[0].set_value("All 16 Weeks (Weeks 1–16)").run()

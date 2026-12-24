@@ -47,6 +47,11 @@ def load_dashboard_bundle() -> dict[str, Any]:
         m2_m3 = json.load(f)
     with open(DASHBOARD_DATA_DIR / "m4_experiment_results.json", "r", encoding="utf-8") as f:
         m4_exp = json.load(f)
+    bonus_path = DASHBOARD_DATA_DIR / "bonus_results.json"
+    bonus = {}
+    if bonus_path.exists():
+        with open(bonus_path, "r", encoding="utf-8") as f:
+            bonus = json.load(f)
 
     return {
         "order_cube": order_cube,
@@ -57,6 +62,7 @@ def load_dashboard_bundle() -> dict[str, Any]:
         "cleaning_audit": cleaning_audit,
         "m2_m3": m2_m3,
         "m4_exp": m4_exp,
+        "bonus": bonus,
     }
 
 
