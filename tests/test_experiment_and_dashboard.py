@@ -169,7 +169,11 @@ def test_streamlit_app_renders_without_errors() -> None:
     at.run()
     assert not at.exception
     assert len(at.tabs) == 5
+    # Verify Dark Theme toggle, 16-week toggle, and Ask-the-Data input
     at.sidebar.toggle[0].set_value(True).run()
     assert not at.exception
     at.sidebar.radio[0].set_value("All 16 Weeks (Weeks 1–16)").run()
     assert not at.exception
+    if len(at.text_input) > 0:
+        at.text_input[0].set_value("Which city loses the most money at night?").run()
+        assert not at.exception

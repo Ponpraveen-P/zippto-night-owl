@@ -39,6 +39,9 @@ The following real mistakes occurred during development and were caught through 
 4. **PowerShell Quoting, Deprecated Warnings & ReportLab PDF Glyph Rendering:**
    - *What happened:* Inline `\"` escapes inside PowerShell `python -c` failed syntax parsing; `dashboard/app.py` emitted Streamlit deprecation warnings for `use_container_width=True`; `bonus_analyses.py` used `.dt.dayofweek` instead of `.dt.day_of_week`; and ReportLab's built-in `Helvetica` font (`WinAnsiEncoding`) rendered `₹` and `≥` as missing-glyph squares (`■`) in the first PDF build.
    - *How it was caught & fixed:* Visual screenshot inspection of `reports/cfo_memo.pdf` caught the `■` glyphs immediately; added `_ascii_safe()` normalization (`₹` → `Rs.`, `≥` → `>=`) in `src/generate_pdfs.py`, replaced `use_container_width=True` with `width="stretch"`, and updated to `.dt.day_of_week`.
+5. **Live Browser QA Visual Contrast & Cloud Dependency Audit (`dashboard/app.py`, `charts.py`, `requirements.txt`):**
+   - *What happened:* Headless `AppTest` and `pytest` passed cleanly, yet live Chromium inspection caught Light-Theme Plotly faint white/gray axis text (caused by Streamlit's default `theme="streamlit"` overriding `plotly_white` under a dark OS browser), overlapping y-tick labels on Chart 12's dual subplot, KPI text wrapping at `1280×800`, and `numpy==2.5.5` pinning `Requires-Python >= 3.12` which could break a Python 3.11 cloud container.
+   - *How it was caught & fixed:* Browser visual QA + `importlib.metadata` check caught all items; added `.streamlit/config.toml`, passed `theme=None` on all Plotly charts, enabled `shared_yaxes=True` on Chart 12, refined responsive KPI/legend margins, and relaxed `requirements.txt` to compatible `>=` bounds.
 
 ---
 

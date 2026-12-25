@@ -117,6 +117,8 @@ def compute_kpis(
             "net_gmv": 0.0,
             "refund_amount": 0.0,
             "aov": 0.0,
+            "night_aov": None,
+            "day_aov": None,
             "cm_per_order": 0.0,
             "cm_total": 0.0,
             "night_cm_per_order": None,
@@ -126,7 +128,11 @@ def compute_kpis(
             "night_users_1plus": 0,
             "night_users_2plus": 0,
             "on_time_pct": 0.0,
+            "night_ontime_pct": None,
+            "day_ontime_pct": None,
             "refund_rate_pct": 0.0,
+            "night_refund_pct": None,
+            "day_refund_pct": None,
         }
 
     gross_gmv = float(filtered_orders["gross_gmv"].sum())
@@ -137,6 +143,35 @@ def compute_kpis(
     night_mask = filtered_orders["is_night"]
     night_orders = int(filtered_orders.loc[night_mask, "orders"].sum())
     day_orders = total_orders - night_orders
+
+    night_aov = (
+        float(filtered_orders.loc[night_mask, "gross_gmv"].sum()) / night_orders if night_orders > 0 else None
+    )
+    day_aov = (
+        float(filtered_orders.loc[~night_mask, "gross_gmv"].sum()) / day_orders if day_orders > 0 else None
+    )
+    night_ontime_pct = (
+        100.0 * float(filtered_orders.loc[night_mask, "on_time_orders"].sum()) / night_orders
+        if night_orders > 0
+        else None
+    )
+    day_ontime_pct = (
+        100.0 * float(filtered_orders.loc[~night_mask, "on_time_orders"].sum()) / day_orders
+        if day_orders > 0
+        else None
+    )
+    night_gross = float(filtered_orders.loc[night_mask, "gross_gmv"].sum())
+    day_gross = float(filtered_orders.loc[~night_mask, "gross_gmv"].sum())
+    night_refund_pct = (
+        100.0 * float(filtered_orders.loc[night_mask, "refund_amount"].sum()) / night_gross
+        if night_gross > 0
+        else None
+    )
+    day_refund_pct = (
+        100.0 * float(filtered_orders.loc[~night_mask, "refund_amount"].sum()) / day_gross
+        if day_gross > 0
+        else None
+    )
 
     use_spine = _use_full_calendar_store_cost(fs)
     var_cm_total = float(filtered_orders["variable_cm"].sum())
@@ -186,6 +221,8 @@ def compute_kpis(
         "net_gmv": net_gmv,
         "refund_amount": refund_amount,
         "aov": gross_gmv / total_orders,
+        "night_aov": night_aov,
+        "day_aov": day_aov,
         "cm_per_order": cm_total / total_orders,
         "cm_total": cm_total,
         "night_cm_per_order": night_cm_per_order,
@@ -195,7 +232,11 @@ def compute_kpis(
         "night_users_1plus": n_1plus,
         "night_users_2plus": n_2plus,
         "on_time_pct": 100.0 * on_time_orders / total_orders,
+        "night_ontime_pct": night_ontime_pct,
+        "day_ontime_pct": day_ontime_pct,
         "refund_rate_pct": (100.0 * refund_amount / gross_gmv) if gross_gmv > 0 else 0.0,
+        "night_refund_pct": night_refund_pct,
+        "day_refund_pct": day_refund_pct,
     }
 
 

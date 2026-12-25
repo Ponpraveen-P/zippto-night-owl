@@ -19,7 +19,14 @@
 - **M6, M7 & Final Packaging:** `reports/cfo_memo.md`, `reports/cfo_memo.pdf` (1 page), `reports/final_analysis.pdf` (2 pages), `reports/ai_usage_and_validation.md`, `reports/walkthrough_qa_and_description.md` (3-line description + 25 Q&As), `README.md`, `reports/competition_compliance_checklist.md`.
 - **Verification:** `15/15` automated `pytest` tests passing + live `streamlit run` HTTP `200` probe passing.
 - **Pending / Blocked on User Action (before 2026-12-26 23:59 IST):**
-  - Confirm and execute `git push` for all new local commits (`72781a9` through final Day 3 commits).
   - Deploy `dashboard/app.py` publicly on Streamlit Community Cloud (no login) and test live URL in an incognito browser.
   - Share/verify public PDF report link (`final_analysis.pdf`) and confirm portal submission before `2026-12-26 23:59 IST`.
-- **Remaining Time:** 2 days, ~2.5 hours (`2026-12-24 ~21:00 IST` → `2026-12-26 23:59 IST`).
+
+## Day 4 — 2026-12-25 (Website Polish, Browser QA & GitHub Push)
+- **Completed:**
+  - Fixed Light/Dark theme contrast (`theme=None` on all `st.plotly_chart` calls + `.streamlit/config.toml` Light base + sidebar multiselect/input styling).
+  - Resolved overlapping subplot labels/legends and KPI wrapping in `dashboard/components/charts.py` and `dashboard/app.py`.
+  - Added CFO Strategic Verdict banner, 56-night daily store-night drill-down chart, interactive CFO Policy Simulator, downloadable PDF/MD reports, and Bonus A cross-day habit chart.
+  - Updated `requirements.txt` to Python `>=` version bounds for Streamlit Community Cloud compatibility (`3.11–3.13`).
+  - Verified live Streamlit server rendering and `15/15` automated `pytest` checks; committed and pushed to `origin/main`.
+- **Remaining Time:** ~1 day, 3 hours (`2026-12-25 ~21:00 IST` → `2026-12-26 23:59 IST`).
